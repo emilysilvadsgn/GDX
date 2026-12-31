@@ -28,9 +28,9 @@
   --text-muted: #7b766c;
   --text-dark: #09090c;
 
-  --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
-  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-serif: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-body: 'Helvetica Neue', Helvetica, Arial, sans-serif;
 
   --radius-sm: 12px;
   --radius-md: 18px;
@@ -217,16 +217,15 @@ a {
 }
 
 .gold-serif-highlight {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-weight: 600;
-  font-size: 1.12em;
-  letter-spacing: -0.01em;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 1em;
+  letter-spacing: -0.02em;
   background: var(--gold-text-grad);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  padding-right: 4px;
 }
 
 /* Specular Rim Glint (Ref 2 BitLease Signature Light Catch) */
@@ -574,6 +573,21 @@ a {
   box-shadow: var(--shadow-card), 0 0 60px rgba(212, 162, 54, 0.08);
 }
 
+.obsidian-monolith--emblem-only {
+  padding: 56px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.obsidian-monolith--emblem-only .monolith-emblem-wrap {
+  padding: 12px 0;
+}
+
+.obsidian-monolith--emblem-only .monolith-vertical-logo {
+  width: 260px;
+}
+
 .monolith-header {
   display: flex;
   align-items: center;
@@ -890,6 +904,11 @@ a {
   justify-content: space-between;
   background:
     radial-gradient(circle at 50% 44%, rgba(226, 179, 73, 0.2) 0%, rgba(16, 15, 22, 0.94) 55%, #07070b 100%);
+}
+
+.cinema-backdrop--clean {
+  justify-content: center;
+  align-items: center;
 }
 
 .cinema-grid-pattern {
@@ -1221,6 +1240,11 @@ a {
   gap: 20px;
 }
 
+.solidity-bar--single {
+  max-width: 560px;
+  grid-template-columns: 1fr;
+}
+
 .solidity-card {
   position: relative;
   display: flex;
@@ -1543,6 +1567,16 @@ a {
   border: 1px solid var(--border-gold);
   box-shadow: var(--shadow-card);
   transition: opacity 0.26s ease, transform 0.26s var(--ease-out);
+}
+
+.company-dossier--single {
+  grid-template-columns: 1fr;
+  max-width: 760px;
+  text-align: center;
+}
+
+.company-dossier--single .dossier-meta {
+  justify-content: center;
 }
 
 .company-dossier.is-swapping {
@@ -1935,11 +1969,11 @@ a {
 }
 
 .role-index {
-  font-family: var(--font-serif);
-  font-style: italic;
-  font-size: 3.4rem;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-style: normal;
+  font-size: 3.1rem;
   line-height: 1;
-  font-weight: 600;
+  font-weight: 700;
   background: var(--gold-text-grad);
   -webkit-background-clip: text;
   background-clip: text;
@@ -2012,7 +2046,7 @@ a {
    ============================================================================ */
 .comp-grid {
   display: grid;
-  grid-template-columns: 1.15fr 1fr 1fr;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -2216,6 +2250,10 @@ a {
   overflow: hidden;
 }
 
+.ceo-photo-stage--tall {
+  height: 515px;
+}
+
 .ceo-aura {
   position: absolute;
   width: 320px;
@@ -2346,6 +2384,11 @@ a {
     opacity 0.52s ease,
     border-color 0.4s ease,
     filter 0.4s ease;
+}
+
+.story-deck-card--clean {
+  justify-content: center;
+  align-items: center;
 }
 
 .story-deck-card::before {
@@ -2723,6 +2766,11 @@ a {
   transition: transform 0.3s var(--ease-out), border-color 0.3s ease, box-shadow 0.3s ease;
 }
 
+.vertical-clip-card--clean {
+  justify-content: center;
+  align-items: center;
+}
+
 .vertical-clip-card--alt {
   background:
     radial-gradient(circle at 50% 25%, rgba(196, 139, 34, 0.24), transparent 60%),
@@ -2866,7 +2914,7 @@ a {
 }
 
 .step-card h3 {
-  margin: 0 0 8px;
+  margin: 0;
   font-family: var(--font-display);
   font-size: 0.98rem;
   font-weight: 700;
@@ -3014,7 +3062,7 @@ a {
 
 .final-title {
   position: relative;
-  margin: 0 auto 14px;
+  margin: 0 auto 32px;
   max-width: 720px;
   font-family: var(--font-display);
   font-size: clamp(2rem, 4vw, 3.25rem);
